@@ -1,0 +1,14 @@
+name: My First Workflow
+
+on: [push]
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a message
+        run: echo "Hello! GitHub Actions is working."
+
+          echo "### Day 1 Lab Complete" >> $GITHUB_STEP_SUMMARY
+          echo "- **Build ID:** ${{ steps.step_vars.outputs.BUILD_ID }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Region:** $DEPLOY_REGION" >> $GITHUB_STEP_SUMMARY
